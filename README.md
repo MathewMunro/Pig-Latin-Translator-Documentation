@@ -59,9 +59,8 @@ ruff check .
 |---|---|
 | `pig_latin_translator_app.py` | Tkinter graphical application and text-to-speech integration. |
 | `_pig_latin_translator_support.py` | Pig Latin translation logic and text processing. |
-| `tests/test_translation.py` | Automated translation-engine tests. |
-| `tests/test_gui.py` | Automated graphical-interface tests. |
-| `tests/pre_commit_checks.py` | Runs unit tests and Ruff linting. |
+| `test_pig_latin_translator_app.py` | Automated translation and GUI tests. |
+| `pre_commit_checks.py` | Runs unit tests and Ruff linting. |
 | `pyproject.toml` | Ruff configuration. |
 | `.github/workflows/tests.yml` | GitHub Actions continuous integration workflow. |
 
